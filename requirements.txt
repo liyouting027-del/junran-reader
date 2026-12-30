@@ -1,0 +1,10 @@
+pymupdf==1.26.7
+Pillow==12.1.1
+reportlab==4.4.10
+numpy==2.2.6
+certifi
+winrt-Windows.Media.Ocr; sys_platform=="win32"
+winrt-Windows.Graphics.Imaging; sys_platform=="win32"
+winrt-Windows.Storage.Streams; sys_platform=="win32"
+winrt-Windows.Globalization; sys_platform=="win32"
+winrt-Windows.Foundation.Collections; sys_platform=="win32"

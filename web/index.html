@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23175e50'/%3E%3Cpath fill='%23fffefa' d='M5 7Q10 6 15 9V25Q10 22 5 23ZM27 7Q22 6 17 9V25Q22 22 27 23Z'/%3E%3C/svg%3E"><title>俊然阅读器 · 海关史料译读</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="brand"><b aria-hidden="true">阅</b>俊然阅读器</div>
+<button data-do="library" id="bookName">打开资料库</button>
+<nav><button data-do="read">对照阅读</button><button data-do="proof">译校</button><button data-do="terms">专名</button><button data-do="notes">笔记</button></nav>
+<div class="tools"><button data-do="settings" title="模型设置" aria-label="模型设置">API</button><button data-do="search" title="全文检索">检索</button><button data-do="typeset">Aa</button><button class="primary" data-do="export">导出</button></div></header>
+<div id="bar"></div>
+<main><aside id="toc"></aside><section id="fac"><div id="paper"></div></section><section id="reader"></section></main>
+<dialog id="dialog"><div id="modal"></div></dialog><div id="toast" role="status"></div>
+<input id="upload" type="file" accept=".pdf,application/pdf" hidden>
+<script src="ui.js"></script></body></html>

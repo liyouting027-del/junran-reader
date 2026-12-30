@@ -1,0 +1,15 @@
+.deps/
+.uv-cache/
+.build/
+__pycache__/
+资料库/
+tmp/
+.DS_Store
+*.log
+.env
+/俊然阅读器.app/
+/俊然阅读器-macOS*.zip
+/俊然阅读器-Windows*.zip
+/思茅报告-跨平台资料库.zip
+/俊然阅读器/
+/俊然阅读器 2/
