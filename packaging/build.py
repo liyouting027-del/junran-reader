@@ -92,6 +92,8 @@ def windows(dst):
 def bundle(stage,label):
     target=ROOT/(TITLE+'-'+label+'.zip')
     shutil.copy2(ROOT/'使用说明.md',stage/'使用说明.md')
+    for name in ('LICENSE', 'THIRD_PARTY_NOTICES.md'):
+        shutil.copy2(ROOT/name,stage/name)
     (stage/'资料库').mkdir()
     with ZipFile(target,'w',ZIP_DEFLATED,compresslevel=5) as z:
         for p in stage.rglob('*'):
